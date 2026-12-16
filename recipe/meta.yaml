@@ -3,7 +3,7 @@
 
 package:
   name: r-transphylo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: be83f290df47b5a3e5c88ec564a7c83e7f067bda33b14b2a62b7521b229f223d
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
